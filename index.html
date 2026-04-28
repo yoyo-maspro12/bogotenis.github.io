@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>BOGOTENIS | Elite COP</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="header-container">
+        <div class="logo">
+            <h1 style="color: var(--accent); margin:0; font-size: 24px;">BOGO<span style="color:white">TENIS</span></h1>
+        </div>
+        <nav class="main-nav">
+            <a href="#inicio">Inicio</a>
+            <a href="#marcas-section">Marcas</a>
+            <a href="#catalogo">Catálogo</a>
+        </nav>
+        <div class="header-actions">
+            <button class="icon-btn cart-btn" id="btn-cart-toggle">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count" id="cart-count">0</span>
+            </button>
+        </div>
+    </div>
+</header>
+
+<div id="cart-sidebar" class="cart-sidebar">
+    <div class="cart-header-side">
+        <h3>Tu Carrito</h3>
+        <button id="close-cart-sidebar" class="close-btn">&times;</button>
+    </div>
+    <div id="cart-items-container" class="cart-items-list"></div>
+    <div class="cart-footer-side">
+        <div class="cart-total-row">
+            <span>Total:</span>
+            <span id="cart-total-price">$0</span>
+        </div>
+        <button class="btn btn-primary" onclick="openContact()">Finalizar Pedido</button>
+        <button class="btn-clear-cart" id="clear-cart">Vaciar Carrito</button>
+    </div>
+</div>
+
+<section class="hero" id="inicio">
+    <div class="hero-content">
+        <span class="hero-badge">Colección 2026 - Envíos a toda Colombia</span>
+        <h1>PISA FUERTE, DESTACA SIEMPRE</h1>
+        <p>Calidad premium y diseño exclusivo.</p>
+        <div class="hero-buttons">
+            <a href="#catalogo" class="btn btn-primary">Ver Catálogo</a>
+            <a href="javascript:void(0)" onclick="openContact()" class="btn btn-secondary">Soporte</a>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="marcas-section">
+    <div class="container">
+        <div class="brands-filter-container">
+            <button class="brand-filter-btn" onclick="filterShoes('NIKE')">NIKE</button>
+            <button class="brand-filter-btn" onclick="filterShoes('JORDAN')">JORDAN</button>
+            <button class="brand-filter-btn" onclick="filterShoes('ADIDAS')">ADIDAS</button>
+            <button class="brand-filter-btn" onclick="filterShoes('YEEZY')">YEEZY</button>
+            <button class="brand-filter-btn" onclick="filterShoes('NB')">NEW BALANCE</button>
+            <button class="brand-filter-btn active" id="btn-all" onclick="filterShoes('all')">TODO</button>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="catalogo">
+    <div class="container">
+        <h2 class="section-title" id="catalogo-title">Nuestros Productos</h2>
+        <div class="products-grid" id="main-grid"></div>
+    </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
